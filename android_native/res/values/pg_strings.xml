@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pg_service_description">Blurs the apps you choose while they are open. It only checks the name of the app in front.</string>
+</resources>
